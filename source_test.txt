@@ -1,0 +1,5 @@
+rows in, rows out, 3-connected: 1 63 True
+exact count on 63 variables: 12288
+rows in, rows out, 3-connected: 3 189 True
+rows in, rows out, 3-connected: 4 252 True
+PASS

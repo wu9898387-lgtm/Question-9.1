@@ -1,0 +1,86 @@
+{
+  "8": {
+    "sheets": 7,
+    "A": [
+      2,
+      1
+    ],
+    "B": [
+      1,
+      1,
+      1
+    ],
+    "D": 4,
+    "source": {
+      "order": 738,
+      "interface_count": 192,
+      "raw_exact_cover": 192
+    },
+    "negative": {
+      "order": 738,
+      "interface_count": 0,
+      "raw_exact_cover": 0
+    },
+    "calibration": {
+      "order": 246,
+      "interface_count": 12,
+      "raw_exact_cover": 12
+    }
+  },
+  "10": {
+    "sheets": 19,
+    "A": [
+      2,
+      1
+    ],
+    "B": [
+      1,
+      1,
+      1
+    ],
+    "D": 4,
+    "source": {
+      "order": 2034,
+      "interface_count": 192,
+      "raw_exact_cover": 192
+    },
+    "negative": {
+      "order": 2034,
+      "interface_count": 0,
+      "raw_exact_cover": 0
+    },
+    "calibration": {
+      "order": 678,
+      "interface_count": 12,
+      "raw_exact_cover": 12
+    }
+  },
+  "12": {
+    "sheets": 30,
+    "A": [
+      3,
+      2
+    ],
+    "B": [
+      2,
+      1,
+      2
+    ],
+    "D": 72,
+    "source": {
+      "order": 3222,
+      "interface_count": 1119744,
+      "raw_exact_cover": 1119744
+    },
+    "negative": {
+      "order": 3222,
+      "interface_count": 0,
+      "raw_exact_cover": 0
+    },
+    "calibration": {
+      "order": 1074,
+      "interface_count": 216,
+      "raw_exact_cover": 216
+    }
+  }
+}

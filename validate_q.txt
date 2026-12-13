@@ -1,0 +1,6 @@
+reduced matrix words up to length 14: 49149
+host vertex count: 42
+alpha: [1, 1, 1] beta: [2, 1] D: 4
+calibrator vertex count: 246
+independent counts by source true bit: {0: 4, 1: 4, 2: 4}
+PASS
